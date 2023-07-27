@@ -32,7 +32,7 @@ Supports `FACTION` and `CLASS` hooks
   * `running: boolean` - `readonly` The player is running.
 
 **Returns**
-`false` - Suppresses the sound entirely.
+* `false` - Suppresses the sound entirely.
 
 ***
 
@@ -44,8 +44,8 @@ Called to determine the default footstep sound for a given situation, e.g. ladde
 * `side: boolean` - Which foot they're using to take the step.
 
 **Returns**
-`sound: string` - Which sound should be played by default.
-`volume: number` - The volume that should be used in the range `0-1`
+* `sound: string` - Which sound should be played by default.
+* `volume: number` - The volume that should be used in the range `0-1`
 
 ***
 
@@ -57,7 +57,7 @@ Called to determine how long to wait until the next footstep.
 * `vel: number` - The player's current velocity.
 
 **Returns**
-`time: number` - How long we should wait before taking another step.
+* `time: number` - How long we should wait before taking another step.
 
 ***
 
@@ -68,7 +68,7 @@ Called to determine the minimum speed below which no footsteps will be played.
 * `client: player` - The player this hook is being called for.
 
 **Returns**
-`vel: number` - The minimum speed.
+* `vel: number` - The minimum speed.
 
 ***
 

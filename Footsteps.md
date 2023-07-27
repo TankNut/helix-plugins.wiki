@@ -7,11 +7,11 @@ This plugin replaces Source's default footstep handling with a custom implementa
 ### HandlePlayerStep(client, side)
 Called every time a player takes a step, allowing you to add custom behavior to when a step is taken or to cancel them out entirely.
 
-#### Arguments
+**Arguments**
 * `client: player` - The player that's taking the step.
 * `side: boolean` - Which foot they're using to take the step, `true` refers to the right foot and `false` refers to the left foot.
 
-#### Returns
+**Returns**
 * `true` - Suppress the default behavior, which is to make a footstep sound.
 
 ***
@@ -21,7 +21,7 @@ Called when the player is about to emit a footstep sound, allowing you to overwr
 
 Supports `FACTION` and `CLASS` hooks
 
-#### Arguments
+**Arguments**
 * `client: player` - The player that's taking the step.
 * `data: table` - A table containing the following fields:
   * `snd: string` - The name of the sound that is about to be played.
@@ -31,7 +31,7 @@ Supports `FACTION` and `CLASS` hooks
   * `submerged: boolean` - `readonly` Is the player standing in water?
   * `running: boolean` - `readonly` The player is running.
 
-#### Returns
+**Returns**
 `false` - Suppresses the sound entirely.
 
 ***
@@ -39,11 +39,11 @@ Supports `FACTION` and `CLASS` hooks
 ### GetDefaultStepSound(client, side)
 Called to determine the default footstep sound for a given situation, e.g. ladder sounds for when the client is climbing a ladder or wade sounds for when the client is standing in water.
 
-#### Arguments
+**Arguments**
 * `client: player` - The player that's taking the step.
 * `side: boolean` - Which foot they're using to take the step.
 
-#### Returns
+**Returns**
 `sound: string` - Which sound should be played by default.
 `volume: number` - The volume that should be used in the range `0-1`
 
@@ -52,11 +52,11 @@ Called to determine the default footstep sound for a given situation, e.g. ladde
 ### GetNextStepTime(client, vel)
 Called to determine how long to wait until the next footstep.
 
-#### Arguments
+**Arguments**
 * `client: player` - The player this hook is being called for.
 * `vel: number` - The player's current velocity.
 
-#### Returns
+**Returns**
 `time: number` - How long we should wait before taking another step.
 
 ***
@@ -64,10 +64,10 @@ Called to determine how long to wait until the next footstep.
 ### GetMinStepSpeed(client)
 Called to determine the minimum speed below which no footsteps will be played.
 
-#### Arguments
+**Arguments**
 * `client: player` - The player this hook is being called for.
 
-#### Returns
+**Returns**
 `vel: number` - The minimum speed.
 
 ***

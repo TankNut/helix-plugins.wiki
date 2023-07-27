@@ -1,1 +1,1 @@
-Welcome to the helix-plugins wiki!
+This wiki is where any relevant documentation will be kept, check the sidebar for a list of plugins that have documentation for them.

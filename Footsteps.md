@@ -1,5 +1,3 @@
-# Footsteps
-
 This plugin replaces Source's default footstep handling with a custom implementation, providing more consistent behavior and various server options which you can view in-game.
 
 ![2023-07-27_21-16-06](https://github.com/TankNut/helix-plugins/assets/1381265/43f401ad-f56d-4647-942b-76b320ac4ee2)
